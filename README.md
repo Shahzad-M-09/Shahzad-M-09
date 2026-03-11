@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi 👋
+I am currently a highschool student who programs mainly in Java and Python
 
 <!--
 **Shahzad-M-09/Shahzad-M-09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
